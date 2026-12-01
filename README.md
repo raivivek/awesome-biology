@@ -337,6 +337,7 @@ Tools
 * [BioPython](http://biopython.org/wiki/Main_Page), Python libraries that implement a rich set of modules to handle wide class of biological computations
 * [SciFeeds](https://scifeeds.com/), Aggregates science mentioned in articles, social media, and news media to help identify important scientific advances
 * [Linuxbrew](http://linuxbrew.sh/), port of Homebrew, a Mac OS package manager, for Linux
+* [SynBio Studio](https://github.com/jorgegn29/Synbio-studio) - Open-source, offline-first IDE for synthetic biology that treats genetic circuits as code.
 
 Journals
 --------
