@@ -339,7 +339,6 @@ Tools
 * [Linuxbrew](http://linuxbrew.sh/), port of Homebrew, a Mac OS package manager, for Linux
 * [SynBio Studio](https://github.com/jorgegn29/Synbio-studio) - Open-source, offline-first IDE for synthetic biology that treats genetic circuits as code.
 
-
 Journals
 --------
 
