@@ -70,6 +70,7 @@ Other awesome lists without the _awesome_ branding.
 #### Tools
 
 * [Biotools by _John Didion_](https://github.com/jdidion/biotools)
+* [Guess The Animal — Taxonomy & Wildlife Bioacoustics Explorer](https://guesstheanimalgame.com/) — Free interactive browser taxonomy tree and wildlife vocalization quiz spanning 365 vertebrate/invertebrate species and 163 real field recordings.
 
 
 General Reading
