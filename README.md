@@ -336,6 +336,7 @@ Tools
 * [scikit-bio](http://scikit-bio.org), in development Python library for bioinformatics
 * [BioPython](http://biopython.org/wiki/Main_Page), Python libraries that implement a rich set of modules to handle wide class of biological computations
 * [SciFeeds](https://scifeeds.com/), Aggregates science mentioned in articles, social media, and news media to help identify important scientific advances
+* [Free Scientific Vector Icons (BioSVG)](https://github.com/xinyao27/free-scientific-icons), 2,600+ open-license biology and lab vector icons (CC0/MIT/CC-BY) with 1-click PowerPoint PNG export and free genetic pedigree/molarity/sample-size tools
 * [Linuxbrew](http://linuxbrew.sh/), port of Homebrew, a Mac OS package manager, for Linux
 
 Journals
