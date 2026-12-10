@@ -70,7 +70,7 @@ Other awesome lists without the _awesome_ branding.
 #### Tools
 
 * [Biotools by _John Didion_](https://github.com/jdidion/biotools)
-
+* [Xook](https://xook.uk) - Free, offline-first browser workbench for Sanger sequencing chromatogram viewing, wet-lab protocol calculators, and publication-grade SVG plotting.
 
 General Reading
 ---------------
