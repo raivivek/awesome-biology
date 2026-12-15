@@ -70,6 +70,7 @@ Other awesome lists without the _awesome_ branding.
 #### Tools
 
 * [Biotools by _John Didion_](https://github.com/jdidion/biotools)
+* [I'm Nene Human Body](https://nene.im/human-body) - NIH/MedlinePlus-sourced physiology explainers covering sneezing, hiccups, burping, and eyebrows.
 
 
 General Reading
