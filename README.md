@@ -337,6 +337,7 @@ Tools
 * [BioPython](http://biopython.org/wiki/Main_Page), Python libraries that implement a rich set of modules to handle wide class of biological computations
 * [SciFeeds](https://scifeeds.com/), Aggregates science mentioned in articles, social media, and news media to help identify important scientific advances
 * [Linuxbrew](http://linuxbrew.sh/), port of Homebrew, a Mac OS package manager, for Linux
+* [Labweave](https://labweave.co/labs/compare), Open directory and cost calculator comparing published outside-user prices, turnaround times, and accepted sample types across US and European university core facilities and 226 commercial CROs for 44 outsourced experiments (CC BY 4.0 open dataset on Zenodo: https://doi.org/10.5281/zenodo.25637917, RRID:SCR_029490)
 
 Journals
 --------
